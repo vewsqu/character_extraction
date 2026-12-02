@@ -1,0 +1,7 @@
+spacy>=3.7,<4.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+# модель spaCy ставится отдельно (это не пакет из PyPI):
+#   python -m spacy download ru_core_news_lg     (подход 3 и API по умолчанию)
+#   python -m spacy download ru_core_news_sm     (подходы 1-2)
